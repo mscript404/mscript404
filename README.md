@@ -5,7 +5,6 @@
 <br/><br/>
 
 </div>
----
  
 ### `languages`
 
@@ -62,17 +61,6 @@
 ![Sensors](https://img.shields.io/badge/Sensors-0f0708?style=flat-square&logo=raspberrypi&logoColor=ff5365)
 ![Motors](https://img.shields.io/badge/Motors-0f0708?style=flat-square&logo=raspberrypi&logoColor=ff5365)
  
-### `architecture`
- 
-```
-Object-Oriented Programming   ████████████████████░░░░  85
-Database Design               ███████████████████░░░░░  80
-MVC & 3-Tier Architecture     ███████████████████░░░░░  80
-UML & Design Patterns         ██████████████████░░░░░░  75
-Web Security                  █████████████████░░░░░░░  70
-Electronics & Robotics        ██████████████████░░░░░░  75
-```
- 
 ---
  
 *a circuit is a promise —*
@@ -87,23 +75,15 @@ Electronics & Robotics        ████████████████�
  
 <div align="center">
  
-<img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=mscript404&theme=github-dark-blue&hide_border=true&background=0d1424&ring=2a4a7a&fire=4a6fa5&currStreakLabel=c8cfe0&sideLabels=5a7a9a&dates=3d5570&currStreakNum=c8cfe0&sideNums=8aa5c5" />
+<img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=mscript404&hide_border=true&background=00000000&ring=e0283a&fire=e0283a&stroke=4d0e12&currStreakNum=e0283a&sideNums=e0283a&currStreakLabel=e0283a&sideLabels=c4525c&dates=8c5a5e" />
  
 </div>
  
 ---
  
 <div align="center">
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1424?style=flat-square&logo=linkedin&logoColor=4a8fc5)](https://www.linkedin.com/in/mathildastephan)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-0d1424?style=flat-square&logo=github&logoColor=c8cfe0)](https://github.com/mscript404)
-&nbsp;
-[![Email](https://img.shields.io/badge/mathildastephan702%40gmail.com-0d1424?style=flat-square&logo=gmail&logoColor=7a9fc5)](mailto:mathildastephan702@gmail.com)
- 
-<br/>
- 
-`CCE · Antonine University · Expected 2029`
+
+`CCE · Expected 2029`
  
 </div>
  
