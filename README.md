@@ -103,38 +103,7 @@ Electronics & Robotics        ████████████████�
  
 <div align="center">
  
-<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mscript404&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1424&icon_color=4a6fa5&title_color=c8cfe0&text_color=5a7a9a&ring_color=2a4a7a" />
-<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mscript404&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1424&title_color=c8cfe0&text_color=5a7a9a&langs_count=6" />
- 
-</div>
- 
-<div align="center">
- 
 <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=mscript404&theme=github-dark-blue&hide_border=true&background=0d1424&ring=2a4a7a&fire=4a6fa5&currStreakLabel=c8cfe0&sideLabels=5a7a9a&dates=3d5570&currStreakNum=c8cfe0&sideNums=8aa5c5" />
- 
-</div>
- 
----
- 
-### `contribution topology`
- 
-<div align="center">
- 
-<img width="680" alt="3D contribution graph" src="https://raw.githubusercontent.com/mscript404/mscript404/main/profile-3d-contrib/profile-night-green.svg" />
- 
-</div>
- 
----
- 
-### `behavioral trace`
- 
-<div align="center">
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mscript404/mscript404/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mscript404/mscript404/output/github-snake.svg" />
-  <img width="680" alt="Contribution snake" src="https://raw.githubusercontent.com/mscript404/mscript404/output/github-snake-dark.svg" />
-</picture>
  
 </div>
  
