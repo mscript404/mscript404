@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Mathilda Stephan, CCE student at Antonine University, seeking a software or engineering internship" />
+<img src="assets/banner.svg" width="100%" />
 
 <br/><br/>
 
