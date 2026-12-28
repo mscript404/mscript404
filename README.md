@@ -1,24 +1,15 @@
 <div align="center">
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=DM+Serif+Display&weight=400&size=64&duration=1&pause=999999&color=EEF0F5&center=true&vCenter=true&repeat=false&width=700&height=90&lines=Mathilda+Stephan" />
-  <img alt="Mathilda Stephan" src="https://readme-typing-svg.demolab.com?font=DM+Serif+Display&weight=400&size=64&duration=1&pause=999999&color=1a2535&center=true&vCenter=true&repeat=false&width=700&height=90&lines=Mathilda+Stephan" />
-</picture>
- 
-<br/>
- 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&size=13&duration=3200&pause=900&color=4A6FA5&center=true&vCenter=true&repeat=true&width=680&height=28&lines=Node.js+%C2%B7+Express+%C2%B7+EJS+%C2%B7+MySQL;Java+%C2%B7+JavaFX+%C2%B7+JDBC+%C2%B7+Multithreading;Raspberry+Pi+Pico+%C2%B7+Sensors+%C2%B7+Motors;UML+%C2%B7+Design+Patterns+%C2%B7+3-Tier+Architecture;robotics+instructor)](https://git.io/typing-svg)
- 
-</div>
- 
----
- 
-```
-software developer  ·  zahle, lebanon  ·  cce @ antonine university
+
+<img src="assets/banner.svg" width="100%" alt="Mathilda Stephan, CCE student at Antonine University, seeking a software or engineering internship" />
+
+<br/><br/>
+
+software developer · zahle, lebanon · cce @ antonine university
+
 building things from the circuit to the browser —
 web apps, desktop apps and robots that find their own way around.
-```
- 
+
+</div>
 ---
  
 ### `languages`
