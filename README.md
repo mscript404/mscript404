@@ -4,70 +4,63 @@
 
 <br/><br/>
 
-software developer · zahle, lebanon · cce @ antonine university
-
-building things from the circuit to the browser —
-web apps, desktop apps and robots that find their own way around.
-
 </div>
 ---
  
 ### `languages`
- 
-![Java](https://img.shields.io/badge/Java-0d1424?style=flat-square&logo=openjdk&logoColor=4a8fc5)
-![C++](https://img.shields.io/badge/C%2B%2B-0d1424?style=flat-square&logo=cplusplus&logoColor=7a9fc5)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1424?style=flat-square&logo=javascript&logoColor=7a9fc5)
-![SQL](https://img.shields.io/badge/SQL-0d1424?style=flat-square&logo=mysql&logoColor=7a9fc5)
-![Python (basic)](https://img.shields.io/badge/Python_%28basic%29-0d1424?style=flat-square&logo=python&logoColor=7a9fc5)
- 
+
+![Java](https://img.shields.io/badge/Java-0f0708?style=flat-square&logo=openjdk&logoColor=ff5365)
+![C++](https://img.shields.io/badge/C%2B%2B-0f0708?style=flat-square&logo=cplusplus&logoColor=ff5365)
+![JavaScript](https://img.shields.io/badge/JavaScript-0f0708?style=flat-square&logo=javascript&logoColor=ff5365)
+![SQL](https://img.shields.io/badge/SQL-0f0708?style=flat-square&logo=mysql&logoColor=ff5365)
+![Python (basic)](https://img.shields.io/badge/Python_%28basic%29-0f0708?style=flat-square&logo=python&logoColor=ff5365)
+
 ---
- 
+
 ### `backend`
- 
-![Node.js](https://img.shields.io/badge/Node.js-0d1424?style=flat-square&logo=nodedotjs&logoColor=4a8fc5)
-![Express](https://img.shields.io/badge/Express-0d1424?style=flat-square&logo=express&logoColor=7a9fc5)
-![EJS](https://img.shields.io/badge/EJS-0d1424?style=flat-square&logo=ejs&logoColor=7a9fc5)
-![JDBC](https://img.shields.io/badge/JDBC-0d1424?style=flat-square&logo=openjdk&logoColor=7a9fc5)
- 
+
+![Node.js](https://img.shields.io/badge/Node.js-0f0708?style=flat-square&logo=nodedotjs&logoColor=ff5365)
+![Express](https://img.shields.io/badge/Express-0f0708?style=flat-square&logo=express&logoColor=ff5365)
+![EJS](https://img.shields.io/badge/EJS-0f0708?style=flat-square&logo=ejs&logoColor=ff5365)
+![JDBC](https://img.shields.io/badge/JDBC-0f0708?style=flat-square&logo=openjdk&logoColor=ff5365)
+
 ---
- 
+
 ### `frontend & desktop`
- 
-![HTML5](https://img.shields.io/badge/HTML5-0d1424?style=flat-square&logo=html5&logoColor=4a8fc5)
-![CSS3](https://img.shields.io/badge/CSS3-0d1424?style=flat-square&logo=css3&logoColor=7a9fc5)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0d1424?style=flat-square&logo=bootstrap&logoColor=7a9fc5)
-![JavaFX](https://img.shields.io/badge/JavaFX-0d1424?style=flat-square&logo=openjdk&logoColor=7a9fc5)
- 
+
+![HTML5](https://img.shields.io/badge/HTML5-0f0708?style=flat-square&logo=html5&logoColor=ff5365)
+![CSS3](https://img.shields.io/badge/CSS3-0f0708?style=flat-square&logo=css3&logoColor=ff5365)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0f0708?style=flat-square&logo=bootstrap&logoColor=ff5365)
+![JavaFX](https://img.shields.io/badge/JavaFX-0f0708?style=flat-square&logo=openjdk&logoColor=ff5365)
+
 ---
- 
+
 ### `data & tools`
- 
-![MySQL](https://img.shields.io/badge/MySQL-0d1424?style=flat-square&logo=mysql&logoColor=4a8fc5)
-![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-0d1424?style=flat-square&logo=mysql&logoColor=7a9fc5)
-![VS Code](https://img.shields.io/badge/VS_Code-0d1424?style=flat-square&logo=visualstudiocode&logoColor=7a9fc5)
-![NetBeans](https://img.shields.io/badge/NetBeans-0d1424?style=flat-square&logo=apachenetbeanside&logoColor=7a9fc5)
-![draw.io](https://img.shields.io/badge/draw.io-0d1424?style=flat-square&logo=diagramsdotnet&logoColor=7a9fc5)
- 
+
+![MySQL](https://img.shields.io/badge/MySQL-0f0708?style=flat-square&logo=mysql&logoColor=ff5365)
+![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-0f0708?style=flat-square&logo=mysql&logoColor=ff5365)
+![VS Code](https://img.shields.io/badge/VS_Code-0f0708?style=flat-square&logo=visualstudiocode&logoColor=ff5365)
+![NetBeans](https://img.shields.io/badge/NetBeans-0f0708?style=flat-square&logo=apachenetbeanside&logoColor=ff5365)
+![draw.io](https://img.shields.io/badge/draw.io-0f0708?style=flat-square&logo=diagramsdotnet&logoColor=ff5365)
+
 ---
- 
+
 ### `security`
- 
-![CSRF Protection](https://img.shields.io/badge/CSRF_Protection-0d1424?style=flat-square&logo=owasp&logoColor=4a8fc5)
-![XSS Prevention](https://img.shields.io/badge/XSS_Prevention-0d1424?style=flat-square&logo=owasp&logoColor=7a9fc5)
-![SQL Injection Prevention](https://img.shields.io/badge/SQL_Injection_Prevention-0d1424?style=flat-square&logo=owasp&logoColor=7a9fc5)
- 
+
+![CSRF Protection](https://img.shields.io/badge/CSRF_Protection-0f0708?style=flat-square&logo=owasp&logoColor=ff5365)
+![XSS Prevention](https://img.shields.io/badge/XSS_Prevention-0f0708?style=flat-square&logo=owasp&logoColor=ff5365)
+![SQL Injection Prevention](https://img.shields.io/badge/SQL_Injection_Prevention-0f0708?style=flat-square&logo=owasp&logoColor=ff5365)
+
 ---
- 
+
 ### `electronics & robotics`
- 
-![Raspberry Pi Pico](https://img.shields.io/badge/Raspberry_Pi_Pico-0d1424?style=flat-square&logo=raspberrypi&logoColor=4a8fc5)
-![Circuit Design](https://img.shields.io/badge/Circuit_Design-0d1424?style=flat-square&logo=kicad&logoColor=7a9fc5)
-![PCB Assembly](https://img.shields.io/badge/PCB_Assembly-0d1424?style=flat-square&logo=kicad&logoColor=7a9fc5)
-![Soldering](https://img.shields.io/badge/Soldering-0d1424?style=flat-square&logo=arduino&logoColor=7a9fc5)
-![Sensors](https://img.shields.io/badge/Sensors-0d1424?style=flat-square&logo=raspberrypi&logoColor=7a9fc5)
-![Motors](https://img.shields.io/badge/Motors-0d1424?style=flat-square&logo=raspberrypi&logoColor=7a9fc5)
- 
----
+
+![Raspberry Pi Pico](https://img.shields.io/badge/Raspberry_Pi_Pico-0f0708?style=flat-square&logo=raspberrypi&logoColor=ff5365)
+![Circuit Design](https://img.shields.io/badge/Circuit_Design-0f0708?style=flat-square&logo=kicad&logoColor=ff5365)
+![PCB Assembly](https://img.shields.io/badge/PCB_Assembly-0f0708?style=flat-square&logo=kicad&logoColor=ff5365)
+![Soldering](https://img.shields.io/badge/Soldering-0f0708?style=flat-square&logo=arduino&logoColor=ff5365)
+![Sensors](https://img.shields.io/badge/Sensors-0f0708?style=flat-square&logo=raspberrypi&logoColor=ff5365)
+![Motors](https://img.shields.io/badge/Motors-0f0708?style=flat-square&logo=raspberrypi&logoColor=ff5365)
  
 ### `architecture`
  
